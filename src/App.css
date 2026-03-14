@@ -1,38 +1,102 @@
-.App {
-  text-align: center;
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body{
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg,#6a11cb,#2575fc);
+  min-height:100vh;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Navbar */
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+
+  color:white;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.logo{
+  font-size:22px;
+  font-weight:bold;
 }
 
-.App-link {
-  color: #61dafb;
+.nav-links a{
+  margin-left:20px;
+  text-decoration:none;
+  color:white;
+  font-weight:500;
+  transition:0.3s;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.nav-links a:hover{
+  color:#ffd700;
+}
+
+/* Page container */
+
+.container{
+  padding:50px;
+}
+
+/* Card UI */
+
+.card{
+  background:white;
+  padding:35px;
+  border-radius:15px;
+
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+
+  max-width:650px;
+  margin:auto;
+
+  text-align:center;
+
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+/* Buttons */
+
+button{
+  background:linear-gradient(45deg,#ff7b00,#ffb347);
+  border:none;
+  color:white;
+
+  padding:12px 25px;
+
+  border-radius:30px;
+
+  font-size:16px;
+
+  cursor:pointer;
+
+  margin-top:20px;
+
+  transition:0.3s;
+}
+
+button:hover{
+  transform:scale(1.05);
+}
+
+/* Dashboard links */
+
+.dashboard-links a{
+  margin:10px;
+  text-decoration:none;
+  font-weight:bold;
+  color:#2575fc;
 }
